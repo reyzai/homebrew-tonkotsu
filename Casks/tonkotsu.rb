@@ -1,6 +1,6 @@
 cask "tonkotsu" do
-  version "1.0.2"
-  sha256 "914a512f4ea7dc7d11ea6fe3c5f7376860c3c12aa91b6b072b611885844c5558"
+  version "1.0.3"
+  sha256 "4a0cf033fcb276217db1bb647b6a2219b553e1bf340953309a3ea4ebb5790bb3"
 
   url "https://github.com/reyzai/tonkotsu/releases/download/v#{version}/Tonkotsu-#{version}-arm64.dmg"
   name "Tonkotsu"
